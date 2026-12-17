@@ -15,3 +15,7 @@ CONFIG_GOOG_USI_STYLUS=m
 # Local kernel options.
 CONFIG_USER_NS=y
 CONFIG_PID_NS=y
+# Filesystem and crypto options.
+CONFIG_BTRFS_FS=y
+# Btrfs selects RAID6_PQ; skip its boot-time benchmark.
+# CONFIG_RAID6_PQ_BENCHMARK is not set
